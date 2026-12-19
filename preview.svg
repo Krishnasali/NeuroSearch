@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 320" font-family="system-ui, sans-serif">
+<rect width="1040" height="320" rx="24" fill="#101827"/>
+<text x="40" y="54" fill="#94baff" font-size="17" letter-spacing="3">NEUROSEARCH   /   SAMPLE RUN</text>
+<text x="40" y="103" fill="#b4c2d7" font-size="18">Indexed</text>
+<text x="40" y="149" fill="#fff" font-weight="600" font-size="36">12</text>
+<text x="370" y="103" fill="#b4c2d7" font-size="18">Shown</text>
+<text x="370" y="149" fill="#fff" font-weight="600" font-size="36">6</text>
+<text x="700" y="103" fill="#b4c2d7" font-size="18">Top score</text>
+<text x="700" y="149" fill="#fff" font-weight="600" font-size="36">0.03279</text>
+<rect x="40.0" y="171.0" width="131.2" height="84.0" fill="#94baff" rx="4" opacity="0.62"/>
+<rect x="200.0" y="172.4" width="131.2" height="82.6" fill="#94baff" rx="4" opacity="0.70"/>
+<rect x="360.0" y="173.7" width="131.2" height="81.3" fill="#94baff" rx="4" opacity="0.78"/>
+<rect x="520.0" y="215.0" width="131.2" height="40.0" fill="#94baff" rx="4" opacity="0.85"/>
+<rect x="680.0" y="215.6" width="131.2" height="39.4" fill="#94baff" rx="4" opacity="0.93"/>
+<rect x="840.0" y="216.2" width="131.2" height="38.8" fill="#94baff" rx="4" opacity="1.00"/>
+<text x="40" y="294" fill="#c1cede" font-size="17">Rank fusion  ·  6 values</text></svg>
